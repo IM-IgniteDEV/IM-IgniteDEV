@@ -99,7 +99,7 @@ I don't just write code. I plan, architect, build, test, and deliver. You get a 
 
 | Period | Project | My Role | What I Built |
 |--------|---------|---------|--------------|
-| 2026 - Present | **OakMont** | Lead Developer | Secure, SysOPS, Development, Websites Support, Accessible, compliant technology for federal agencies & enterprise |
+| 2026 - Present | [**OAKMONT**](https://oakmonttechnologies.com) | Lead Developer | Secure, SysOPS, Development, Websites Support, Accessible, compliant technology for federal agencies & enterprise |
 | Jun 2026 - Present | **JustVanilla** | Developer | Optimalization, SysOPS, Java |
 | 2026 - Jan 2026 | **LegionHytale** | Lead Developer | Survival Hytale server · Java · Hytale |
 | Mar 2026 - Present | **Aurora** | Developer | New generation Towny - Really advanced mechanics · Java · Hytale |
@@ -142,6 +142,19 @@ I don't just write code. I plan, architect, build, test, and deliver. You get a 
 | [**SimpleJSONConfig**](https://www.spigotmc.org/members/ignitedstudios.596329/#resources) | Smart JSON/YAML config & data store library for Bukkit/Spigot/Paper · ⭐⭐⭐⭐⭐ |
 | [**2Devs-EquipmentEffects**](https://www.spigotmc.org/members/ignitedstudios.596329/#resources) | Potion effects, particles & permissions on equipment · ⭐⭐⭐⭐⭐ (4 ratings, 1,500+ downloads) |
 | **IgniteFishingEvents** · **IgniteStreakRewards** · **IgniteLeveling** · **IgniteBackpack** | Utility plugins - free, production-ready, install and go |
+
+---
+
+## Outside Minecraft
+
+At [OAKMONT](https://oakmonttechnologies.com) I build tools for people who run servers, make videos and play on PC.
+
+| Product | What it does |
+|---------|--------------|
+| [**SysPaladin**](https://syspaladin.com) | Watches Ubuntu and Debian servers for new vulnerabilities and fixes what you let it. The [website check](https://syspaladin.com/check) is free |
+| [**OAKMONT Shorts**](https://shorts.oakmonttechnologies.com) | Turns a brief, a web page or a long stream into finished vertical shorts |
+| [**OakmontGamer**](https://gaming.oakmonttechnologies.com/oakmont-gamer) | Records a match and names what caused each stutter |
+| [**vps-hardening-check**](https://github.com/OakmontTechnologies/vps-hardening-check) | One shell script that checks the basic defences of a Linux server. Free and open source |
 
 ---
 
